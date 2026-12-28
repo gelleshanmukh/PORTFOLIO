@@ -1,0 +1,701 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gelle Shanmukh — B.Tech CSE (AI &amp; ML) Portfolio</title>
+  <meta name="description" content="Personal portfolio of Gelle Shanmukh, second-year B.Tech Computer Science and Engineering (AI &amp; ML) student at SRM University-AP, Amaravati. Seeking software engineering and AI/ML internships.">
+  <!-- TODO: Add <meta property="og:image" content="..."> once a public site URL and social preview asset path are configured -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#1F108E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#3730A3',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#5B5A86',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2DFFF',
+        'light-on-secondary-container': '#1F108E',
+        'light-tertiary': '#511C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#752C00',
+        'light-on-tertiary-container': '#FFDBCC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF8FF',
+        'light-on-background': '#1B1B22',
+        'light-surface': '#FCF8FF',
+        'light-surface-dim': '#DCD8E3',
+        'light-surface-bright': '#FCF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F2FC',
+        'light-surface-container': '#F0ECF6',
+        'light-surface-container-high': '#EAE6F1',
+        'light-surface-container-highest': '#E4E1EB',
+        'light-on-surface': '#1B1B22',
+        'light-surface-variant': '#E4E0F1',
+        'light-on-surface-variant': '#464553',
+        'light-outline': '#777584',
+        'light-outline-variant': '#C8C4D5',
+        'light-inverse-surface': '#303037',
+        'light-inverse-on-surface': '#F3EFF9',
+        'light-inverse-primary': '#C3C0FF',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#231691',
+        'dark-primary-container': '#3730A3',
+        'dark-on-primary-container': '#E2DFFF',
+        'dark-secondary': '#C4C1F5',
+        'dark-on-secondary': '#2D2C55',
+        'dark-secondary-container': '#43426D',
+        'dark-on-secondary-container': '#E2DFFF',
+        'dark-tertiary': '#FFB694',
+        'dark-on-tertiary': '#571F00',
+        'dark-tertiary-container': '#752C00',
+        'dark-on-tertiary-container': '#FFDBCC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13131A',
+        'dark-on-background': '#E4E1EB',
+        'dark-surface': '#13131A',
+        'dark-surface-dim': '#13131A',
+        'dark-surface-bright': '#393840',
+        'dark-surface-container-lowest': '#0E0D14',
+        'dark-surface-container-low': '#1B1B22',
+        'dark-surface-container': '#1F1F26',
+        'dark-surface-container-high': '#2A2931',
+        'dark-surface-container-highest': '#35343C',
+        'dark-on-surface': '#E4E1EB',
+        'dark-surface-variant': '#464553',
+        'dark-on-surface-variant': '#C8C4D5',
+        'dark-outline': '#918F9E',
+        'dark-outline-variant': '#464553',
+        'dark-inverse-surface': '#E4E1EB',
+        'dark-inverse-on-surface': '#303037',
+        'dark-inverse-primary': '#544FC0',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Faustina"', 'sans-serif'],
+        'headline': ['"Faustina"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Faustina:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Top Navigation Bar -->
+    <header class="sticky top-0 z-40 border-b border-light-outline-variant bg-light-surface/95">
+      <div class="max-w-5xl mx-auto px-gutter-lg md:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#about" class="inline-flex items-center gap-gutter-sm font-headline text-title-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm px-1">
+          <span data-design-text-token="title-lg">Gelle Shanmukh</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#skills" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1">
+            <span data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="#projects" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1">
+            <span data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#education" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1">
+            <span data-design-text-token="label-lg">Education</span>
+          </a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-drawer" hidden class="md:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-md">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-sm">
+          <a href="#about" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:text-light-primary py-2 px-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#skills" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:text-light-primary py-2 px-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Skills</span>
+          </a>
+          <a href="#projects" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:text-light-primary py-2 px-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Projects</span>
+          </a>
+          <a href="#education" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:text-light-primary py-2 px-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Education</span>
+          </a>
+          <a href="#contact" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:text-light-primary py-2 px-2 rounded hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. Hero Section -->
+      <section id="about" class="max-w-5xl mx-auto px-gutter-lg md:px-gutter-xl pt-section-sm pb-section-sm md:pt-section-lg md:pb-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <p class="font-mono text-mono-sm text-light-primary tracking-wide">
+                <span data-design-text-token="mono-sm">B.Tech CSE (AI &amp; ML) Student · SRM University-AP</span>
+              </p>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Gelle Shanmukh</h1>
+            </div>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Second-year Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at SRM University-AP. Building foundational strengths in C, C++, Java, and Python with interests in software development, artificial intelligence, and data analytics. Seeking internships to apply programming fundamentals and contribute to real-world systems.
+            </p>
+
+            <!-- Primary & Secondary CTAs + Quick Links -->
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">View Projects</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+              </a>
+
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:border-light-outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">Contact Me</span>
+              </a>
+
+              <div class="flex items-center gap-gutter-sm sm:ml-gutter-sm">
+                <a href="https://github.com/gelleshanmukh" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" class="inline-flex items-center gap-gutter-xs px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"></path>
+                  </svg>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">GitHub</span>
+                </a>
+
+                <a href="https://www.linkedin.com/in/gelle-shanmukh-666a693a2" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="inline-flex items-center gap-gutter-xs px-3 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+                  </svg>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">LinkedIn</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Resume placeholder note -->
+            <div class="flex items-center gap-gutter-sm text-body-sm text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">description</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Resume PDF: <span class="font-mono text-mono-sm text-light-primary">Add link</span></span>
+            </div>
+          </div>
+
+          <!-- Portrait Photo -->
+          <div class="order-first lg:order-last lg:col-span-4 flex justify-start lg:justify-end">
+            <figure class="w-44 sm:w-52 lg:w-full max-w-xs rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-1.5 shadow-sm">
+              <div class="overflow-hidden rounded bg-light-surface-container">
+                <img src="images/image_1.png" alt="Portrait of Gelle Shanmukh" width="512" height="683" loading="eager" decoding="sync" class="w-full aspect-[3/4] h-auto object-cover object-top block">
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Skills & Tooling Section -->
+      <section id="skills" class="bg-light-surface-container-low border-y border-light-outline-variant py-section-sm md:py-section-lg">
+        <div class="max-w-5xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Skills &amp; Tooling</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+              Core computer science fundamentals paired with full-stack JavaScript and SQLite tooling from active project work.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Card 1: Languages & CS Core -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:border-light-outline">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">terminal</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Languages &amp; CS Core</h3>
+              </header>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">C</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">C++</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">Java</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">Python (Foundational)</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">Data Structures &amp; Algorithms</span>
+                </span>
+              </div>
+            </article>
+
+            <!-- Card 2: Web & App Stack -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:border-light-outline">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">layers</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Web &amp; App Stack</h3>
+              </header>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">React 19</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">Vite</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">React Router</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">Tailwind CSS v4</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">Recharts</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">Node.js (v22 LTS)</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">Express</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">SQLite</span>
+                </span>
+              </div>
+            </article>
+
+            <!-- Card 3: Developer Tools -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change ease-state-change hover:border-light-outline">
+              <header class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">build</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Developer Tools</h3>
+              </header>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">Git</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">GitHub</span>
+                </span>
+                <span data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-mono text-mono-sm">
+                  <span data-design-text-token="mono-sm">VS Code</span>
+                </span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Featured Project Section -->
+      <section id="projects" class="max-w-5xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-section-lg">
+        <div class="flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Featured Project</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose">
+              End-to-end full-stack engineering focused on API security, input validation, and database transaction integrity.
+            </p>
+          </div>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg shadow-sm">
+            <header class="flex flex-wrap items-start justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface">
+                  Stock Inventory Management System
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+                  Full-stack inventory management application designed with authenticated API access, schema validation, rate limiting, and transactional SQLite integrity.
+                </p>
+              </div>
+              <span data-component-id="chip-status" data-component-type="chip" data-component-variant="assist" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md shrink-0">
+                <span data-design-text-token="label-md">In Progress</span>
+              </span>
+            </header>
+
+            <!-- Architecture Breakdown -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg pt-gutter-sm">
+              <!-- Frontend -->
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">web</span>
+                  <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Frontend</h4>
+                </div>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">React 19</span>
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">Vite</span>
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">React Router</span>
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">Tailwind CSS v4</span>
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">Recharts</span>
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">Lucide React</span>
+                </div>
+              </div>
+
+              <!-- Backend -->
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">dns</span>
+                  <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Backend</h4>
+                </div>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">Node.js (v22 LTS)</span>
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">Express</span>
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">Zod validation</span>
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">JWT (jsonwebtoken)</span>
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">bcrypt</span>
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">helmet</span>
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">cors</span>
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">express-rate-limit</span>
+                  <span class="px-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-mono text-mono-sm text-light-on-surface">node-cron</span>
+                </div>
+              </div>
+
+              <!-- Database -->
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs text-light-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">database</span>
+                  <h4 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Database</h4>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  SQLite (<span class="font-mono text-mono-sm text-light-on-surface">better-sqlite3</span> with WAL mode, foreign keys, synchronous <span class="font-mono text-mono-sm text-light-on-surface">BEGIN IMMEDIATE</span> transactions, SQL migrations, and seed script)
+                </p>
+              </div>
+            </div>
+
+            <footer class="pt-gutter-md border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex flex-wrap items-center gap-gutter-md">
+                <a href="https://github.com/gelleshanmukh" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                  <span data-design-text-token="label-lg">View on GitHub</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                </a>
+
+                <span class="inline-flex items-center gap-gutter-xs px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-low font-body text-body-sm text-light-on-surface-variant">
+                  <span>Live Demo:</span>
+                  <span class="font-mono text-mono-sm text-light-primary">Add link</span>
+                </span>
+              </div>
+
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                Note: Repository and live demo links can be updated to the specific repo URL once public.
+              </p>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Education Section -->
+      <section id="education" class="bg-light-surface-container-low border-y border-light-outline-variant py-section-sm md:py-section-lg">
+        <div class="max-w-5xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Education</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- B.Tech -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums">In Progress | Current CGPA: 8.6</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                  B.Tech in Computer Science and Engineering (AI &amp; ML)
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  SRM University-AP, Amaravati
+                </p>
+              </div>
+            </article>
+
+            <!-- Class XII -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums">Score: 92%</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">
+                  Class XII
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  FIITJEE College
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Contact Section -->
+      <section id="contact" class="max-w-5xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Contact Details -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Contact</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Open to software engineering internships, AI/ML project collaborations, and entry-level engineering conversations.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <!-- Email with click-to-copy -->
+              <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-0.5 min-w-0">
+                  <span class="font-label text-label-md text-light-on-surface-variant">Email</span>
+                  <a href="mailto:gvslk1309@gmail.com" class="font-mono text-mono-sm text-light-on-surface hover:text-light-primary truncate">
+                    gvslk1309@gmail.com
+                  </a>
+                </div>
+                <button id="copy-email-btn" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-md shrink-0 transition-colors duration-state-change hover:border-light-primary hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <span id="copy-email-icon" class="material-symbols-outlined text-label-lg" aria-hidden="true">content_copy</span>
+                  <span id="copy-email-label" data-design-text-token="label-md">Copy</span>
+                </button>
+              </div>
+
+              <!-- Phone -->
+              <div class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-label text-label-md text-light-on-surface-variant">Phone</span>
+                  <a href="tel:+917732061112" class="font-mono text-mono-sm text-light-on-surface hover:text-light-primary tabular-nums">
+                    +91 7732061112
+                  </a>
+                </div>
+                <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">call</span>
+              </div>
+
+              <!-- Social Links -->
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <a href="https://github.com/gelleshanmukh" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center justify-between gap-gutter-sm transition-colors duration-state-change hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">GitHub</span>
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">open_in_new</span>
+                </a>
+
+                <a href="https://www.linkedin.com/in/gelle-shanmukh-666a693a2" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center justify-between gap-gutter-sm transition-colors duration-state-change hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">LinkedIn</span>
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Minimal Contact Form -->
+          <div class="lg:col-span-7">
+            <form id="contact-form" novalidate class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Your Name</span>
+                  <input id="contact-name" name="name" type="text" required placeholder="Recruiter or collaborator name" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 transition-colors duration-state-change focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary/20">
+                </label>
+
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email Address</span>
+                  <input id="contact-email" name="email" type="email" inputmode="email" required placeholder="name@company.com" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 transition-colors duration-state-change focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary/20">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Message</span>
+                <textarea id="contact-message" name="message" rows="4" required placeholder="Share internship role details, project inquiry, or interview availability" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 transition-colors duration-state-change focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary/20"></textarea>
+              </label>
+
+              <p id="form-feedback" role="status" aria-live="polite" hidden class="font-body text-body-sm rounded px-3 py-2"></p>
+
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                  <span data-design-text-token="label-lg">Send Message</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                </button>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Opens your mail client with pre-filled details.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low py-gutter-lg">
+      <div class="max-w-5xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-wrap items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-sm text-light-on-surface-variant">
+          Gelle Shanmukh · B.Tech CSE (AI &amp; ML) · SRM University-AP, Amaravati
+        </p>
+        <div class="flex items-center gap-gutter-md">
+          <a href="https://github.com/gelleshanmukh" target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">GitHub</a>
+          <a href="https://www.linkedin.com/in/gelle-shanmukh-666a693a2" target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // Mobile drawer toggle
+      var menuToggle = document.getElementById('mobile-menu-toggle');
+      var menuIcon = document.getElementById('mobile-menu-icon');
+      var mobileDrawer = document.getElementById('mobile-drawer');
+      var mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (menuToggle && mobileDrawer && menuIcon) {
+        menuToggle.addEventListener('click', function () {
+          var isOpen = !mobileDrawer.hasAttribute('hidden');
+          if (isOpen) {
+            mobileDrawer.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          } else {
+            mobileDrawer.removeAttribute('hidden');
+            menuToggle.setAttribute('aria-expanded', 'true');
+            menuIcon.textContent = 'close';
+          }
+        });
+
+        for (var i = 0; i < mobileLinks.length; i++) {
+          mobileLinks[i].addEventListener('click', function () {
+            mobileDrawer.setAttribute('hidden', '');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuIcon.textContent = 'menu';
+          });
+        }
+      }
+
+      // Click-to-copy email with visual feedback
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyLabel = document.getElementById('copy-email-label');
+      var copyIcon = document.getElementById('copy-email-icon');
+      var emailAddress = 'gvslk1309@gmail.com';
+
+      if (copyBtn && copyLabel && copyIcon) {
+        copyBtn.addEventListener('click', function () {
+          var setCopied = function () {
+            copyLabel.textContent = 'Copied';
+            copyIcon.textContent = 'check';
+            setTimeout(function () {
+              copyLabel.textContent = 'Copy';
+              copyIcon.textContent = 'content_copy';
+            }, 2000);
+          };
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(emailAddress).then(setCopied).catch(function () {
+              setCopied();
+            });
+          } else {
+            setCopied();
+          }
+        });
+      }
+
+      // Client-side validation + mailto fallback for contact form
+      var contactForm = document.getElementById('contact-form');
+      var feedback = document.getElementById('form-feedback');
+
+      if (contactForm && feedback) {
+        contactForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+          var nameInput = document.getElementById('contact-name');
+          var emailInput = document.getElementById('contact-email');
+          var messageInput = document.getElementById('contact-message');
+
+          var nameVal = nameInput ? nameInput.value.trim() : '';
+          var emailVal = emailInput ? emailInput.value.trim() : '';
+          var messageVal = messageInput ? messageInput.value.trim() : '';
+
+          if (!nameVal || !emailVal || emailVal.indexOf('@') === -1 || !messageVal) {
+            feedback.textContent = 'Please enter your name, a valid email address, and a short message.';
+            feedback.className = 'font-body text-body-sm rounded px-3 py-2 bg-light-error-container text-light-on-error-container';
+            feedback.removeAttribute('hidden');
+            return;
+          }
+
+          feedback.textContent = 'Prepared email draft for gvslk1309@gmail.com. Launching your mail client.';
+          feedback.className = 'font-body text-body-sm rounded px-3 py-2 bg-light-secondary-container text-light-on-secondary-container';
+          feedback.removeAttribute('hidden');
+
+          var subject = encodeURIComponent('Portfolio Inquiry from ' + nameVal);
+          var body = encodeURIComponent('Name: ' + nameVal + '\nEmail: ' + emailVal + '\n\n' + messageVal);
+          window.location.href = 'mailto:gvslk1309@gmail.com?subject=' + subject + '&body=' + body;
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
